@@ -1,8 +1,9 @@
 # 👋 Hi, I'm Enrico
 
-IT & Telecommunications graduate (2026). I started out scripting and running
-game servers, and now I'm moving into cybersecurity and systems
-administration: I want to know how to attack a system *and* how to defend it.
+I hold a technical high school diploma in IT & Telecommunications (Italy, 2026).
+I started out scripting and running game servers, and now I'm moving into
+cybersecurity and systems administration: I want to know how to attack a
+system *and* how to defend it.
 
 ## 🔐 Security & Systems *(learning)*
 
