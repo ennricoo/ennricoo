@@ -1,26 +1,28 @@
-# 👋 Hey, I'm Enrico!
+# 👋 Hi, I'm Enrico
 
-## 💻 GitHub Profile
+IT & Telecommunications graduate (2026). I started out scripting and running
+game servers, and now I'm moving into cybersecurity and systems
+administration: I want to know how to attack a system *and* how to defend it.
 
-Welcome to my GitHub! I'm a passionate developer specializing in web development, Discord bot creation, and FiveM server customization. I love working with code and am always up for a new challenge.
+## 🔐 Security & Systems *(learning)*
 
-## 🛠 My Skills
+- Linux server administration on VPS
+- Firewalls: UFW, iptables
+- Network scanning with Nmap, penetration testing basics on Kali Linux
+- Self-hosting with Docker Compose and MariaDB
 
-- 🔵 **Senior Lua Developer**
-- 🌐 **Medium HTML/CSS Developer**
-- 🚀 **Medium C/C++ Developer**
-- ⚙️ **Junior JavaScript Developer**
-- 💾 **Junior sql Developer**
-- 🤖 **Discord Bot Developer**
-- 🎮 **FiveM Developer**
-- 💻 **Full-Stack Web Developer**
+## 💻 Development
 
-## 🚀 What I Do
+- **Lua / Luau**: FiveM (ESX), Roblox, Teardown mods *(my strongest language)*
+- **Web**: HTML, CSS, JavaScript
+- **Also used**: C/C++, SQL, Discord bots
 
-- Building dynamic and responsive websites
-- Developing custom Discord bots with advanced features
-- Creating and optimizing custom scripts for FiveM
+## 🚀 Project
 
-## 🌱 Currently Learning
+- **FiveM server (ESX)**: managed a Linux-hosted server and wrote custom,
+  performance-focused scripts *(past project)*
 
-I'm always expanding my knowledge in development, currently diving deeper into JavaScript.
+## 🌱 Currently
+
+- Taking courses in ethical hacking and systems administration
+- Working towards LPI certifications
